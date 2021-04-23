@@ -1,0 +1,1 @@
+Menu allows users to perform an action from the list of choices.
